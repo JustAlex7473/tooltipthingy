@@ -17,10 +17,14 @@ object EnchantsConfig : CategoryKt("enchants"), AutoTranslated {
     val center by autoBoolean(true)
     val stackingProgress by autoBoolean(true)
 
+    init { autoSeparator("name_color") }
+
     val ultimateNameColor by gradientColor(DisplayColor.LIGHT_PURPLE)
-    val maxNameColor by gradientColor(DisplayColor.GOLD)
+    val maxNameColor by gradientColor(DisplayColor.BLUE)
     val normalNameColor by gradientColor(DisplayColor.BLUE)
     val lockedNameColor by gradientColor(DisplayColor.GRAY)
+
+    init { autoSeparator("level_color") }
 
     val maxLevelColor by gradientColor(DisplayColor.GOLD)
     val normalLevelColor by gradientColor(DisplayColor.BLUE)

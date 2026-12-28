@@ -112,33 +112,41 @@
             "@value": "Stacking Progress",
             "desc": "Enables showing the progress of stacking enchantments"
           },
+          "name_color": {
+            "@value": "Name Color Settings",
+            "desc": "Colors used for the text/background of the name, depending on \"Name Background\""
+          },
           "ultimateNameColor": {
             "@value": "Ultimate Name Color",
-            "desc": "The color of the ultimate enchantment text/background, depending on \"Name Background\""
+            "desc": "Used for all ultimate enchants."
           },
           "maxNameColor": {
             "@value": "Max Name Color",
-            "desc": "The color of maxed enchantment text/background, depending on \"Name Background\""
+            "desc": "Used for enchantments that have reached their highest level on the item."
           },
           "normalNameColor": {
             "@value": "Normal Name Color",
-            "desc": "The color of normal enchantment text/background, depending on \"Name Background\""
+            "desc": "Used for all enchantments that are not: locked, maxed or an ultimate."
           },
           "lockedNameColor": {
             "@value": "Locked Name Color",
-            "desc": "The color of locked enchantment text/background, depending on \"Name Background\""
+            "desc": "Used if your enchantment level is too low to use the enchantment."
+          },
+          "level_color": {
+            "@value": "Level Color Settings",
+            "desc": "Colors used for the background of the level."
           },
           "lockedLevelColor": {
             "@value": "Locked Level Color",
-            "desc": "The color of the background of the level when the enchantment isn't unlocked."
+            "desc": "Used if your enchantment level is too low to use the enchantment."
           },
           "normalLevelColor": {
             "@value": "Normal Level Color",
-            "desc": "The color of the background of the level when the enchantment is unlocked but not maxed."
+            "desc": "Used for all unlocked but not maxed enchantments."
           },
           "maxLevelColor": {
             "@value": "Max Level Color",
-            "desc": "The color of the background of the level when the enchantment is maxed."
+            "desc": "Used for enchantments that have reached their highest level on the item."
           }
         }
       },
