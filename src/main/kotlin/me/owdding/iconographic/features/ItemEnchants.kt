@@ -5,6 +5,7 @@ import me.owdding.iconographic.ExtractableTooltipLine
 import me.owdding.iconographic.Iconographic.id
 import me.owdding.iconographic.TooltipLine
 import me.owdding.iconographic.config.GradientColorOptionWidget
+import me.owdding.iconographic.config.categories.misc.MiscConfig
 import me.owdding.iconographic.config.categories.visuals.EnchantsConfig
 import me.owdding.iconographic.font
 import me.owdding.iconographic.system.RegisterFeature
@@ -110,7 +111,7 @@ data object ItemEnchants : TooltipFeature() {
     ) {
         fun toComponent() = fromLevelAndName(
             enchantmentName = enchantment,
-            nameColor = if (ultimate) EnchantsConfig.ultimateNameColor else EnchantsConfig.normalNameColor,
+            nameColor = getEnchantmentNameColor(),
             level = level,
             levelColor = when {
                 !unlocked -> EnchantsConfig.lockedLevelColor
@@ -120,6 +121,18 @@ data object ItemEnchants : TooltipFeature() {
             roman = EnchantsConfig.roman,
             stackingProgress = stackingProgress,
         )
+
+        private fun getEnchantmentNameColor(): GradientColorOptionWidget.OptionState {
+            return if (ultimate) {
+                EnchantsConfig.ultimateNameColor
+            } else {
+                when {
+                    !unlocked -> EnchantsConfig.lockedNameColor
+                    isMaxed -> EnchantsConfig.maxNameColor
+                    else -> EnchantsConfig.normalNameColor
+                }
+            }
+        }
     }
 
     fun List<EnchantLine>.compose(): List<List<Component>> {

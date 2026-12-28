@@ -3,16 +3,14 @@ package me.owdding.iconographic.config.categories.misc
 import com.teamresourceful.resourcefulconfig.api.types.options.TranslatableValue
 import com.teamresourceful.resourcefulconfigkt.api.CategoryKt
 import me.owdding.iconographic.config.AutoTranslated
-import me.owdding.iconographic.config.GradientColorOption
-import me.owdding.iconographic.config.GradientColorOptionWidget
 import me.owdding.iconographic.features.ClickFeature
-import me.owdding.iconographic.utils.chat.DisplayColor
 
 object MiscConfig : CategoryKt("misc"), AutoTranslated {
     override val translationBase: String = "iconographic.config.misc"
     override val name: TranslatableValue = Translated(translationBase)
 
     init { autoSeparator("misc") }
+
     val alignedItemAbility by autoBoolean(false)
     val clickIcons by autoEnum(ClickFeature.Style.REPLACE)
     val enchantedBookNames by autoBoolean(true)

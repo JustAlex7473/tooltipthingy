@@ -18,7 +18,9 @@ object EnchantsConfig : CategoryKt("enchants"), AutoTranslated {
     val stackingProgress by autoBoolean(true)
 
     val ultimateNameColor by gradientColor(DisplayColor.LIGHT_PURPLE)
+    val maxNameColor by gradientColor(DisplayColor.GOLD)
     val normalNameColor by gradientColor(DisplayColor.BLUE)
+    val lockedNameColor by gradientColor(DisplayColor.GRAY)
 
     val maxLevelColor by gradientColor(DisplayColor.GOLD)
     val normalLevelColor by gradientColor(DisplayColor.BLUE)
