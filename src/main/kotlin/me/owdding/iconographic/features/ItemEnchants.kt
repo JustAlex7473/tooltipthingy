@@ -61,7 +61,6 @@ data object ItemEnchants : TooltipFeature() {
 
         var modified = false
         val enchants = mutableListOf<EnchantLine>()
-        val skyblockId = getSkyBlockId()
         while (canRead() && !peek().isEmpty()) {
             val line = read()
             if (line.isEnchantmentLine()) {
@@ -74,7 +73,7 @@ data object ItemEnchants : TooltipFeature() {
                     val data = EnchantmentRepoData.data.find { it.name == enchantName }
                     val unlocked = name.color != TextColor.GRAY
                     val ultimate = data?.isUltimate ?: false
-                    val maxLevel = data?.perItemOverrides[skyblockId] ?: data?.maxLevel
+                    val maxLevel = data?.getMaxLevel(this@modifyEntries)
                     val isMaxed = maxLevel == enchantLevel
 
                     enchants += EnchantLine(
