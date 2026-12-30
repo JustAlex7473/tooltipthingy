@@ -1,0 +1,16 @@
+{
+    "animation": {
+        "interpolate": true,
+        "width": 18,
+        "height": 14
+    },
+    "gui": {
+        "scaling": {
+            "type": "tile",
+            "border": 0,
+            "height": 7,
+            "width": 9,
+            "stretch_inner": false
+        }
+    }
+}

@@ -1,5 +1,6 @@
 package me.owdding.iconographic.config.categories.visuals
 
+import com.teamresourceful.resourcefulconfig.api.types.info.Translatable
 import com.teamresourceful.resourcefulconfig.api.types.options.TranslatableValue
 import com.teamresourceful.resourcefulconfigkt.api.CategoryKt
 import me.owdding.iconographic.config.AutoTranslated
@@ -25,4 +26,14 @@ object VisualsConfig : CategoryKt("visuals"), AutoTranslated {
     val alignedStats by autoBoolean(true)
     val colorStatName by autoBoolean(false)
     val extraStatsDisplay by autoEnum(ExtraStatDisplay.NORMAL)
+    // TODO: translation strings
+    val enrichedBackground by autoEnum(EnrichedBackgroundType.OFF)
+}
+
+enum class EnrichedBackgroundType : Translatable {
+    OFF, STATIC, ANIMATED
+    ;
+
+    fun isSelected() = VisualsConfig.enrichedBackground == this
+    override fun getTranslationKey(): String = "iconographic.config.visuals.EnrichedBackgroundType.${name.lowercase()}"
 }

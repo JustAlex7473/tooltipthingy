@@ -1,0 +1,11 @@
+{
+  "gui": {
+    "scaling": {
+      "type": "tile",
+      "border": 0,
+      "height": 7,
+      "width": 9,
+      "stretch_inner": false
+    }
+  }
+}
